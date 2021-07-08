@@ -18,7 +18,7 @@
 * Utilities
 * Z-index
 ![image](https://user-images.githubusercontent.com/86947613/124886491-7aceea00-dffe-11eb-9de0-ced4d74eec07.png)
-### Content: gồm các options điều chỉnh một số nội dung của trang web
+### Content: gồm các options điều chỉnh nội dung 
 * Reboot
 * Typography
 * Images
