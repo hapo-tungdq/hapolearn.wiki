@@ -25,7 +25,7 @@
 * Tables
 * Figures
 ![image](https://user-images.githubusercontent.com/86947613/124886986-f4ff6e80-dffe-11eb-931c-2b0077e344c1.png)
-### Components:
+### Components: chưa các components có thêm vào cho đẹp hơn
 * Accordion
 * Alerts
 * Badge
@@ -50,7 +50,7 @@
 * Toasts
 * Tooltips
 ![image](https://user-images.githubusercontent.com/86947613/124887106-13656a00-dfff-11eb-9165-a24984e71097.png)
-### Utilities:
+### Utilities: gồm các tiện ích
 * API
 * Background
 * Borders
